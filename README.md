@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Mental Health Score Predictor
 
 A machine-learning web application that estimates a mental health score (0–10) from self-reported demographic, academic, social-media-use, lifestyle, and stress information.
@@ -207,6 +206,3 @@ Check the dataset's original source and license before redistributing it. No sou
 - The frontend currently targets `http://127.0.0.1:8000`; change `API_BASE` in `script.js` if the backend is hosted elsewhere.
 - The backend currently allows requests from all origins through wildcard CORS. Restrict allowed origins before deploying publicly.
 - The repository's model file is a required runtime artifact. Do not remove it unless you provide a replacement and update the loading path.
-=======
-# mental-health-score-predictor
->>>>>>> 39d22f5a950e3f5d168ff3dc52fcf3dc5dc42a7b
